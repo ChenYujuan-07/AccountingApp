@@ -62,6 +62,7 @@ public partial class MainWindowViewModel : ViewModelBase
 
     public async Task InitializeAsync()
     {
+        await EnsureSampleDataAsync();
         await RefreshAsync();
     }
 
@@ -96,6 +97,17 @@ public partial class MainWindowViewModel : ViewModelBase
     {
         await RefreshAsync();
         StatusMessage = "筛选已应用。";
+    }
+
+    [RelayCommand]
+    private async Task ResetFilterAsync()
+    {
+        FilterFrom = null;
+        FilterTo = null;
+        FilterCategory = null;
+        SearchTerm = null;
+        await RefreshAsync();
+        StatusMessage = "已显示全部记录。";
     }
 
     [RelayCommand]
@@ -175,5 +187,45 @@ public partial class MainWindowViewModel : ViewModelBase
         Amount = 0;
         EntryCategory = "General";
         OccurredOn = DateTime.Now;
+    }
+
+    private async Task EnsureSampleDataAsync()
+    {
+        var existing = await _ledgerService.GetEntriesAsync();
+        if (existing.Count > 0)
+        {
+            return;
+        }
+
+        var now = DateTimeOffset.Now;
+        var samples = new[]
+        {
+            new LedgerEntry
+            {
+                Description = "工资收入",
+                Amount = 8000m,
+                Category = "收入",
+                RecordedAt = now.AddDays(-7)
+            },
+            new LedgerEntry
+            {
+                Description = "午餐消费",
+                Amount = -45.5m,
+                Category = "餐饮",
+                RecordedAt = now.AddDays(-2)
+            },
+            new LedgerEntry
+            {
+                Description = "公交出行",
+                Amount = -5m,
+                Category = "出行",
+                RecordedAt = now.AddDays(-1)
+            }
+        };
+
+        foreach (var sample in samples)
+        {
+            await _ledgerService.AddEntryAsync(sample);
+        }
     }
 }

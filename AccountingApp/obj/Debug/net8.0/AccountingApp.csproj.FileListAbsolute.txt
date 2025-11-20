@@ -261,3 +261,4 @@ E:\全栈\AccountingApp\AccountingApp\AccountingApp\obj\Debug\net8.0\refint\Acco
 E:\全栈\AccountingApp\AccountingApp\AccountingApp\obj\Debug\net8.0\AccountingApp.pdb
 E:\全栈\AccountingApp\AccountingApp\AccountingApp\obj\Debug\net8.0\AccountingApp.genruntimeconfig.cache
 E:\全栈\AccountingApp\AccountingApp\AccountingApp\obj\Debug\net8.0\ref\AccountingApp.dll
+E:\全栈\AccountingApp\AccountingApp\AccountingApp\obj\Debug\net8.0\AccountingApp.sourcelink.json
