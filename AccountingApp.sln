@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AccountingApp", "AccountingApp\AccountingApp.csproj", "{5A7F9C54-18E1-47F0-8F09-3B6B163052AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AccountingApp.Tests", "AccountingApp.Tests\AccountingApp.Tests.csproj", "{2B1114D0-9A0F-4F2E-9420-AF8C2F4E0F62}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A7F9C54-18E1-47F0-8F09-3B6B163052AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A7F9C54-18E1-47F0-8F09-3B6B163052AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A7F9C54-18E1-47F0-8F09-3B6B163052AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A7F9C54-18E1-47F0-8F09-3B6B163052AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B1114D0-9A0F-4F2E-9420-AF8C2F4E0F62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B1114D0-9A0F-4F2E-9420-AF8C2F4E0F62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B1114D0-9A0F-4F2E-9420-AF8C2F4E0F62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B1114D0-9A0F-4F2E-9420-AF8C2F4E0F62}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

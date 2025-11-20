@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+            targetNamespace="urn:schemas-microsoft-com:asm.v1"
+            xmlns="urn:schemas-microsoft-com:asm.v1"
+            elementFormDefault="qualified"
+            attributeFormDefault="unqualified">
+
+  <xsd:element name="assembly">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:element ref="assemblyIdentity"/>
+        <xsd:element ref="dependency" minOccurs="0" maxOccurs="unbounded"/>
+        <xsd:any minOccurs="0" processContents="lax"/>
+      </xsd:sequence>
+      <xsd:attribute name="manifestVersion" type="xsd:string" use="required"/>
+    </xsd:complexType>
+  </xsd:element>
+
+  <xsd:element name="assemblyIdentity">
+    <xsd:complexType>
+      <xsd:attribute name="version" type="xsd:string" use="required"/>
+      <xsd:attribute name="processorArchitecture" type="xsd:string" use="optional"/>
+      <xsd:attribute name="name" type="xsd:string" use="required"/>
+      <xsd:attribute name="type" type="xsd:string" use="optional"/>
+      <xsd:attribute name="publicKeyToken" type="xsd:string" use="optional"/>
+      <xsd:attribute name="language" type="xsd:string" use="optional"/>
+    </xsd:complexType>
+  </xsd:element>
+
+  <xsd:element name="dependency">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:element ref="dependentAssembly"/>
+      </xsd:sequence>
+    </xsd:complexType>
+  </xsd:element>
+
+  <xsd:element name="dependentAssembly">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:element ref="assemblyIdentity"/>
+      </xsd:sequence>
+    </xsd:complexType>
+  </xsd:element>
+
+</xsd:schema>
+
